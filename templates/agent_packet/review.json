@@ -1,0 +1,12 @@
+{
+  "schema": "storypoledoc.packet-review/1.0",
+  "packet_id": "",
+  "packet_hash": "",
+  "reviewer": "",
+  "reviewed_at": "",
+  "independent": false,
+  "verdict": "pending",
+  "findings": [],
+  "unresolved_disagreements": [],
+  "notes": ""
+}

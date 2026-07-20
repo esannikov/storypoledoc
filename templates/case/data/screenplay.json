@@ -1,0 +1,17 @@
+{
+  "screenplay": {
+    "schema_version": "storypoledoc.screenplay/1.0",
+    "draft_id": "{{CASE_ID}}-DRAFT-01",
+    "title": "{{TITLE}}",
+    "status": "research_draft",
+    "language": "uk",
+    "duration_target_min": null,
+    "logline": "",
+    "editorial_contract": [
+      "Факт, claim, інтерпретація і simulation мають різні visible labels.",
+      "Кожен factual block посилається на event record.",
+      "Майбутнє інтерв'ю існує як production_note, а не вигаданий sync."
+    ],
+    "sequences": []
+  }
+}

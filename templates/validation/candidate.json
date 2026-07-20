@@ -1,0 +1,11 @@
+{
+  "set_id": "replace-with-annotator-or-system-id",
+  "items": [
+    {
+      "item_id": "A001",
+      "label": "fact",
+      "evidence_ids": ["EV001"],
+      "record_ids": ["E001"]
+    }
+  ]
+}

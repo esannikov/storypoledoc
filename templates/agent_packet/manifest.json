@@ -1,0 +1,29 @@
+{
+  "schema": "storypoledoc.agent-packet/1.0",
+  "packet_id": "{{PACKET_ID}}",
+  "case_id": "{{CASE_ID}}",
+  "role": "{{ROLE}}",
+  "created_by": "{{OPERATOR}}",
+  "created_at": "{{NOW}}",
+  "status": "draft",
+  "objective": "",
+  "scope": {
+    "included": [],
+    "excluded": []
+  },
+  "allowed_data_files": [],
+  "independence": {
+    "prior_case_outputs_access": "none",
+    "other_agent_packets_access": "none",
+    "current_case_access": "protocol_only",
+    "assigned_packet_ids": [],
+    "holdout_access": "none",
+    "conflicts_or_prior_knowledge": []
+  },
+  "methods": {
+    "agent_or_human": "",
+    "model_or_tool": "",
+    "prompt_or_protocol_ref": "",
+    "notes": ""
+  }
+}

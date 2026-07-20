@@ -1,0 +1,34 @@
+{
+  "schema": "storypoledoc.experiment/1.0",
+  "case_id": "{{CASE_ID}}",
+  "registered_at": "{{TODAY}}",
+  "status": "draft",
+  "research_questions": [],
+  "case_selection_rationale": "",
+  "corpus": {
+    "inclusion_rules": [],
+    "exclusion_rules": [],
+    "known_contamination": [],
+    "source_cutoff": null
+  },
+  "isolation": {
+    "prior_case_outputs_forbidden": true,
+    "other_agent_packets_hidden_until_adjudication": true,
+    "holdout_material": [],
+    "holdout_opens_after_run_id": null,
+    "opaque_model_disclosure": "pipeline-held-out only; model-training contamination cannot be guaranteed"
+  },
+  "passes": [
+    {"id": "P1", "role": "scope_corpus", "independent": true, "status": "pending"},
+    {"id": "P2", "role": "extraction", "independent": true, "status": "pending"},
+    {"id": "P3", "role": "verification", "independent": true, "status": "pending"},
+    {"id": "P4", "role": "narrative", "independent": false, "status": "pending"},
+    {"id": "P5", "role": "comparison", "independent": true, "status": "locked"}
+  ],
+  "outcomes": {
+    "primary": ["unsupported_claim_rate", "evidence_link_precision", "evidence_link_recall"],
+    "secondary": ["abstention_rate", "temporal_invariant_violations", "human_revision_reasons"],
+    "qualitative": ["causal_clarity", "scene_necessity", "cinematic_viability", "documentary_ethics"]
+  },
+  "change_rule": "Any engine or protocol change after the first case is seen creates a new release and requires all cases to be rerun."
+}
